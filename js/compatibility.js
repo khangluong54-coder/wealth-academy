@@ -1,0 +1,4 @@
+function recordError(e){window.waErrors=window.waErrors||[];window.waErrors.push(String(e.message||e));}
+function motionMode(){put('motion',get('motion','light')==='premium'?'light':'premium');syncMode();}
+function syncMode(){document.getElementById('motionMode').textContent=get('motion','light')==='premium'?'Lật sách: Premium':'Lật sách: Ổn định';}
+function systemCheck(){modalbody.replaceChildren();const h=document.createElement('h2');h.textContent='Kiểm tra hệ thống · V4.3';modalbody.append(h);const rows=['Giao thức: '+location.protocol,'Số trang: '+pages.length,'Lưu dữ liệu: '+(storageOK?'Khả dụng':'Chỉ lưu trong phiên hiện tại'),'Chế độ: '+get('motion','light'),'Lỗi ghi nhận: '+((window.waErrors||[]).join(' | ')||'Chưa ghi nhận')];rows.forEach(t=>{const p=document.createElement('p');p.textContent=t;modalbody.append(p)});if(!modal.open)modal.showModal();}
