@@ -1,0 +1,23 @@
+/* V4.5: mobile-only layout; desktop stylesheet remains unchanged. */
+@media (max-width:759px), (pointer:coarse) and (max-width:1000px) and (max-height:600px) {
+ html{height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ body{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+ header{flex:none;display:grid;grid-template-columns:1fr auto;gap:3px;padding:5px 8px;min-width:0}
+ header strong{font-size:13px;letter-spacing:1px} header small{display:none}
+ header>div:not(.tools){grid-row:2;grid-column:1/-1;justify-content:space-between;gap:2px}
+ header>button{grid-column:2;grid-row:1} header button{min-height:40px;font-size:12px;padding:5px 8px}
+ header .tools,header.tools-open .tools{right:4px;max-width:calc(100vw - 20px);max-height:55vh;max-height:55dvh;overflow:auto;overscroll-behavior:contain;grid-template-columns:1fr 1fr}
+ #book,#book.single{flex:1 1 0;min-height:0;width:calc(100% - 16px);max-width:600px;margin:5px auto;zoom:1!important;touch-action:pan-y pinch-zoom}
+ #book>article{height:100%;width:100%;min-height:0!important;max-height:none;overflow:hidden!important}
+ #book>article:not(.cover) .page-inner{padding:18px 16px;overflow-wrap:anywhere}
+ #book>article.cover .page-inner{padding:0}
+ #book>article .folio{bottom:5px;right:12px}
+ #book .corner-grip{width:30px;height:30px}
+ footer{flex:none;width:100%;padding:3px 8px 6px;gap:8px;flex-wrap:nowrap}footer button{min-height:44px;white-space:nowrap;padding:6px 10px}footer small{font-size:12px}footer progress{display:block;margin-top:4px}
+ #modal{width:calc(100% - 16px);max-width:560px;max-height:85vh;max-height:85dvh;padding:14px;overscroll-behavior:contain}#modal input,#modal textarea,#modal select{font-size:16px!important}#modal button{min-height:44px} .wa-toc-row{white-space:normal}
+ #book input[type=number],#book select{font-size:16px} #book .wa-widget{max-width:100%}
+ #book.wa-reading>article:not(.cover){overflow-y:auto!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+ #book.wa-reading>article:not(.cover) .page-inner{position:relative;transform:none!important;width:100%!important;padding-bottom:38px}
+ #book.wa-reading>article:not(.cover) .folio{display:none}
+}
+@media (pointer:coarse) and (orientation:landscape) and (max-height:600px){header{display:flex;flex-wrap:nowrap}header>div:not(.tools){justify-content:center}header button{min-height:34px}footer button{min-height:36px}#book,#book.single{max-width:760px}}
