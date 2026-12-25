@@ -22,3 +22,20 @@ body,button,input,select,textarea,.cover h1,.cover-brand{font-family:"FS Albert 
 @keyframes waTurnIn{from{opacity:.65;transform:perspective(1400px) rotateY(var(--wa-turn-angle, -12deg));}to{opacity:1;transform:none;}}
 #book.wa-turn-in>article{animation:waTurnIn .38s ease-out both;transform-origin:center;}
 @media(prefers-reduced-motion:reduce){#book.wa-turn-in>article{animation:none;}}
+/* V4.4.2: fixed editorial canvas, scaled to actual cover dimensions */
+#book .cover .cover-copy{position:absolute;box-sizing:border-box;width:480px;height:650px;padding:38px;gap:0;justify-content:flex-start;overflow:hidden;font-family:'FS Albert Pro','FS Albert','Segoe UI',Arial,sans-serif;}
+#book .cover .cover-brand{font-size:36px!important;line-height:1.12;letter-spacing:1.6px;white-space:nowrap;font-weight:800;}
+#book .cover .cover-kicker{font-size:12px;letter-spacing:2px;margin:12px 0 20px!important;white-space:nowrap;}
+#book .cover .cover-index{font-size:14px;padding-top:12px;margin:0!important;}
+#book .cover h1{font-size:54px!important;line-height:1.12;letter-spacing:-1.5px;margin:17px 0 23px!important;font-weight:800;}
+#book .cover h1 span{display:block;white-space:nowrap;}
+#book .cover p{font-size:15px!important;line-height:1.35;margin:0 0 17px!important;max-width:100%;}
+#book .cover .primary{font-size:13px;padding:15px 20px;margin:0!important;white-space:nowrap;}
+#book .cover .primary:hover{background:#a90e29;color:white;}
+#book .cover .cover-edition{font-size:10px;margin-top:10px!important;letter-spacing:1px;}
+#modal.wa-editorial{width:min(760px,94vw);max-width:94vw;max-height:86vh;padding:0;background:#faf8f2;color:#172638;border:1px solid #d9d4ca;border-radius:16px;overflow:auto;}
+#modal.wa-editorial #modalbody{padding:0 24px 20px;}
+#modal.wa-editorial>button{display:block;margin:0 24px 20px auto;background:#172638;color:white;border:0;}
+.wa-panel-head{margin:0 -24px 20px;padding:22px 24px;background:#172638;color:#fff;border-bottom:4px solid #c8102e;position:sticky;top:0;z-index:2;}
+.wa-panel-head small{font-size:10px;letter-spacing:2px;color:#c6d1df;}.wa-panel-head h2{font:700 29px/1.2 'FS Albert Pro','FS Albert','Segoe UI',Arial,sans-serif;margin:6px 0;}.wa-panel-head p{margin:0;color:#d6dce5;font-size:13px;}
+.wa-panel-search,.wa-note-input{width:100%;border:1px solid #c9c5bd;border-radius:8px;padding:12px;background:white;color:#172638;}.wa-panel-search{margin-bottom:16px;}.wa-toc-group{margin:0 0 18px;}.wa-toc-group h3{font-size:14px;color:#a70d2b;letter-spacing:.5px;margin:12px 0 8px;}.wa-toc-row{display:flex;align-items:center;gap:12px;text-align:left;width:100%;border:0;border-bottom:1px solid #e5dfd5;border-radius:0;background:transparent;padding:10px 8px;font-size:14px;}.wa-toc-row:hover,.wa-toc-row[aria-current=true]{background:#eee8df;}.wa-toc-num{min-width:38px;color:#a70d2b;font-weight:700;font-variant-numeric:tabular-nums;}.wa-toc-title{flex:1;}.wa-note-input{min-height:150px;resize:vertical;}.wa-note-card{background:white;border:1px solid #e1dcd3;border-left:3px solid #c8102e;border-radius:8px;padding:14px;margin:10px 0;}.wa-note-card p{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0;}.wa-note-card button{font-size:12px;}.wa-note-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 22px;}.wa-note-actions .primary{background:#c8102e;color:white;}.wa-note-status{font-size:13px;color:#536173;}

@@ -1,2 +1,2 @@
 window.addEventListener('error',e=>recordError(e.message));window.addEventListener('unhandledrejection',e=>recordError(e.reason||'Promise error'));
-try{render(Number(get('page','0'))||0);book.style.zoom=Number(get('zoom','100'))/100;syncMode();document.getElementById('startup').hidden=true;}catch(e){recordError(e);document.getElementById('startup').textContent='Không thể khởi tạo sách. Hãy tải lại trang hoặc gửi thông tin lỗi cho bộ phận hỗ trợ: '+e.message;}
+try{render(0);book.style.zoom=Number(get('zoom','100'))/100;syncMode();document.getElementById('startup').hidden=true;}catch(e){recordError(e);document.getElementById('startup').textContent='Không thể khởi tạo sách. Hãy tải lại trang hoặc gửi thông tin lỗi cho bộ phận hỗ trợ: '+e.message;}
